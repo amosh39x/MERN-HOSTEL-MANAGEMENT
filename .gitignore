@@ -1,3 +1,6 @@
 node_modules
+<<<<<<< HEAD
 dist
+=======
+>>>>>>> 31fd809f5c037bb7ca37933005347c7d1313e616
 .env
